@@ -1,0 +1,11 @@
+RFID Tag,First Name,Last Name,Email,Phone,Organization,Position,Seat Number,Visitor Type
+RF001,John,Doe,john.doe@email.com,+1-234-567-8901,Tech Solutions Inc,Manager,A-15,VIP
+RF002,Jane,Smith,jane.smith@email.com,+1-234-567-8902,Marketing Pro Ltd,Marketing Specialist,B-23,Non-VIP
+RF003,Michael,Johnson,m.johnson@email.com,+1-234-567-8903,Design Studio,Creative Director,VIP-01,VIP
+RF004,Sarah,Williams,sarah.w@email.com,+1-234-567-8904,Finance Corp,Financial Analyst,C-12,Non-VIP
+RF005,David,Brown,david.brown@email.com,+1-234-567-8905,Innovation Labs,Senior Engineer,VIP-02,VIP
+RF006,Lisa,Davis,lisa.davis@email.com,+1-234-567-8906,Consulting Group,Business Consultant,D-08,Non-VIP
+RF007,Robert,Miller,robert.m@email.com,+1-234-567-8907,Software Solutions,Software Developer,E-19,Non-VIP
+RF008,Emily,Wilson,emily.wilson@email.com,+1-234-567-8908,Creative Agency,Art Director,VIP-03,VIP
+RF009,James,Moore,james.moore@email.com,+1-234-567-8909,Business Partners,Operations Manager,F-14,Non-VIP
+RF010,Amanda,Taylor,amanda.t@email.com,+1-234-567-8910,Strategic Advisors,Senior Advisor,VIP-04,VIP
